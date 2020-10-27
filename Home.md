@@ -2,3 +2,12 @@
 
 ## Team ground rule
 [팀 그라운드 룰 notion](https://www.notion.so/grasshopperbears/cb4e0618606e471ca1cd387135151507)
+
+
+## 📅 Daily 회의록
+
+| 일    |   월   | 화     | 수     |   목   | 금     |   토   |
+| ----- |:------:| ------ | ------ |:------:| ------ |:------:|
+|       | [26](https://www.notion.so/grasshopperbears/2020-10-26-6563c18dd38b438ab544bfc9efe5ced8) | [27](https://www.notion.so/grasshopperbears/2020-10-27-fb07a435d7cb4097968111c3225d7376) | [28]() | [29]() | [30]() | [31]() |
+| [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
+| [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
