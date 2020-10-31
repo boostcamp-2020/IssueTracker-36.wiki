@@ -10,7 +10,7 @@
 | [👩 J096 석민지](https://github.com/mjseok) | [💩 J135 이도경](https://github.com/dogyeong)   | [🐜 J163 이진우](https://github.com/GrasshopperBears) | [🧑 J180 전세웅](https://github.com/saeeng)  |
 | -------- | -------- | -------- |-------- |
 | <img src="https://user-images.githubusercontent.com/57527380/97649629-2486d000-1a9b-11eb-9887-4241aeb15753.png" width="100"/> | <img src="https://avatars1.githubusercontent.com/u/40662323?s=460&u=424e2d075fc649dc46ae1ab4485189d0db3d9bdd&v=4" width="100"/>     |   <img src="https://user-images.githubusercontent.com/34625313/97673417-19e62e00-1acf-11eb-945e-7d019952e558.jpg" width="100"/>   | <img src="https://user-images.githubusercontent.com/41819176/97649574-07520180-1a9b-11eb-8826-a083e991d605.jpg" width="100"/>
-| 즐겁게 합시당     | ^^;     | 맥주가 좋아 | 아니...ㅌㅇㅊㅇ |
+| 즐겁게 합시당     | Give me ★     | 맥주가 좋아 | 아니...ㅌㅇㅊㅇ |
 
 
 <br/>
