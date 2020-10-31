@@ -1,8 +1,11 @@
-## 👨‍💻부스트캠프 팀 프로젝트 36팀의 Wiki입니다!👩‍💻
-
-### 팀원소개                                                                                                                                                                                                       
+### 🎉 부스트캠프 팀 프로젝트 36팀의 Wiki입니다! 🎉
 
 <img src="https://user-images.githubusercontent.com/57527380/97649542-f0131400-1a9a-11eb-9c50-b5a35c8565c7.jpg"  width="500"/> 
+
+<br/>
+<br/>
+
+### 👨‍💻 팀원소개 👩‍💻                                                                                                                                                                                                      
 
 | [👩 J096 석민지](https://github.com/mjseok) | [💩 J135 이도경](https://github.com/dogyeong)   | [🐜 J163 이진우](https://github.com/GrasshopperBears) | [🧑 J180 전세웅](https://github.com/saeeng)  |
 | -------- | -------- | -------- |-------- |
@@ -10,13 +13,16 @@
 | 즐겁게 합시당     | ^^;     | 맥주가 좋아 | 아니...ㅌㅇㅊㅇ |
 
 
+<br/>
+<br/>
 
-### 배포 주소
+### 👇 배포 주소 👇
+
 [Team 36!](http://101.101.210.128/)
 
+<br/>
 
-
-### Documents
+### 📌 바로가기 📌
 
 - [그라운드 룰](https://www.notion.so/grasshopperbears/cb4e0618606e471ca1cd387135151507)
 - [회의록](https://www.notion.so/75413f2683ab4d898b08a3cfec2afa7e?v=88fb0285730e46a3b1c5725de7a3c960)
@@ -28,6 +34,5 @@
 - [백엔드 폴더구조](https://www.notion.so/774d3728842149d799fe312c85ce58c5?v=28a99d56428244d5b8c3dd70ca13f023)
 - [프론트엔드 폴더구조](https://www.notion.so/210af864e08047cc8c5567df429b778d)
 - [관련 페이지 링크모음](https://www.notion.so/7178d5d2ff084b03aa4ba48f27124bdf)
+- [ERD](https://www.notion.so/ERD-ab6aeb70f8994aa0b93c775ba53fc7c0)
 
-### ERD
-![image](https://user-images.githubusercontent.com/57527380/97648722-ce189200-1a98-11eb-8337-2701fafc923c.png)
