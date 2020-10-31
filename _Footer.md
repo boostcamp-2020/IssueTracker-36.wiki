@@ -1,1 +1,1 @@
-```Copyright boostcamp```
+© Boostcamp Group Projdect Team 36
